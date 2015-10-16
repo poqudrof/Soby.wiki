@@ -4,5 +4,5 @@ Welcome to the Soby wiki!
 Guide to extend the class [SobyPlayer](Soby Player)
 
 ### Inkscape - Sozi 
-Insert a [video](video)
-Insert an [animation](animation)
+* Insert a [video](video)
+* Insert an [animation](animation)
