@@ -52,7 +52,7 @@ puts @current_slide_no.to_s
 
 ### Methods to redefine 
 
-Methods such as the slide_number can be tweaked for a special style. 
+Methods such as the slide_number can be tweaked for a more personal style. 
 
 ``` ruby 
 # default version 
