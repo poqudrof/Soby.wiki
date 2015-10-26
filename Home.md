@@ -1,8 +1,10 @@
 Welcome to the Soby wiki!
 
-###  Ruby - JRubyArt - Processing
+### Customize the presentation
+> Ruby - JRubyArt - Processing
 Guide to extend the class [SobyPlayer](Soby Player)
 
-### Inkscape - Sozi 
+### Create the presentation content 
+> Inkscape - Sozi 
 * Insert a [video](video)
 * Insert an [animation](animation)
