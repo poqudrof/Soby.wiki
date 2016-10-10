@@ -1,5 +1,7 @@
 Welcome to the Soby wiki!
 
+## [[Create]] a presentation. 
+
 ### Customize the presentation
 
 > Ruby - JRubyArt - Processing
