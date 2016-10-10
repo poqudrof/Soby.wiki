@@ -15,4 +15,8 @@ It is a good size to create the slides. The slides are embedded in a rectangle u
 
 ### Create slides. 
 
-Create two slides of the size of the background and move them around so that they do not overlap. Then select the first rectangle and the second one (using shift to select both). Then select in the menu `Extensions -> Sozi`.   
+Create two slides of the size of the background and move them around so that they do not overlap. Then select the first rectangle and the second one (using shift to select both). Then select in the menu `Extensions -> Sozi`.  Press the green `+` twice to add the two a slides.
+
+Save the presentation and run it in Soby! Save it as inkscape svg (the default format for Inkscape).  
+
+`$ soby presentation.svg` 
