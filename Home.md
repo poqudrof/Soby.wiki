@@ -1,16 +1,8 @@
 Welcome to the Soby wiki!
 
-## [[Create]] a presentation. 
+### Guides 
 
-### Customize the presentation
-
-> Ruby - JRubyArt - Processing
-
-Guide to extend the class [SobyPlayer](Soby Player)
-
-### Create the presentation content 
-
-> Inkscape - Sozi 
-
+* [[Create]] a presentation. 
+*  Code in Ruby: extend the class [SobyPlayer](Soby Player)
 * Insert a [video](video)
 * Insert an [animation](animation)
