@@ -50,6 +50,13 @@ puts @current_slide_no.to_s
 
 ```
 
+### Load a presentation 
+
+``` ruby 
+    path = presentation_path + "/presentation2.svg"
+    @presentation2 = Soby::load_presentation path
+```
+
 ### Methods to redefine 
 
 Methods such as the slide_number can be tweaked for a more personal style. 
