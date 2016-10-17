@@ -9,3 +9,4 @@ Welcome to the Soby wiki!
 * [[Keyboard commands]]
 * Insert a [video](video)
 * Insert an [animation](animation)
+* [Create a pdf](Create pdf) 
