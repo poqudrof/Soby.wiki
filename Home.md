@@ -3,7 +3,7 @@
 
 Please have a look at the examples before starting your first presentation. 
 
-In Soby, you [[create presentations]] from Inkscape. Then you can write your 
+In Soby, you [create presentations](Create) from Inkscape. Then you can write your 
 own code in Ruby by extending the [SobyPlayer](Soby-Player) class.
 
 Soby can be run from command line, or as a standalone program. Check out the [[keyboard commands]]
